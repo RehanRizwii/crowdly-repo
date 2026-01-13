@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom base styles */
+:root {
+  --primary: #0095f6;
+}
